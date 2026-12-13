@@ -1,0 +1,91 @@
+scenarios_set,rule,rule_code,driver_group,scenarios,share_of_drivers_median,crash_change_pct_median,harsh_events_change_pct_median,premium_change_pct_median,mean_care_median,mean_care_traditional_median
+all scenarios,Up 1 / up 2,g1p2,nearly always in the good band (chance above 95%),400,0.3151,-0.11,-0.47,-12.28,0.0689,0.0667
+all scenarios,Up 1 / up 2,g1p2,in between,400,0.5385,-6.58,-5.55,-3.86,0.1345,0.0667
+all scenarios,Up 1 / up 2,g1p2,nearly always in the poor band (chance below 5%),400,0.1483,-5.22,-4.12,7.2,0.1201,0.0667
+all scenarios,Up 1 / up 3,g1p3,nearly always in the good band (chance above 95%),400,0.3227,-0.27,-1.01,-19.74,0.0716,0.0667
+all scenarios,Up 1 / up 3,g1p3,in between,400,0.5339,-9.8,-9.33,-5.07,0.1849,0.0667
+all scenarios,Up 1 / up 3,g1p3,nearly always in the poor band (chance below 5%),400,0.1404,-7.28,-6.15,16.36,0.1534,0.0667
+all scenarios,No move / up 2,g0p2,nearly always in the good band (chance above 95%),400,0.3059,5.6,2.31,-14.91,0.022,0.0667
+all scenarios,No move / up 2,g0p2,in between,400,0.5484,-7.64,-6.62,-0.49,0.1535,0.0667
+all scenarios,No move / up 2,g0p2,nearly always in the poor band (chance below 5%),400,0.1449,-6.41,-5.01,16.41,0.1322,0.0667
+all scenarios,"Up 1 / up 2, band every year",ey_g1p2,nearly always in the good band (chance above 95%),399,0.3073,1.59,0.49,-42.92,0.0537,0.0665
+all scenarios,"Up 1 / up 2, band every year",ey_g1p2,in between,399,0.581,-6.16,-10.26,-16.58,0.194,0.0665
+all scenarios,"Up 1 / up 2, band every year",ey_g1p2,nearly always in the poor band (chance below 5%),399,0.1083,6.72,1.96,184.12,0.0839,0.0665
+all scenarios,Discount of equal strength,disc_for_g1p2,nearly always in the good band (chance above 95%),400,0.3165,-0.07,-0.48,-9.83,0.0707,0.0667
+all scenarios,Discount of equal strength,disc_for_g1p2,in between,400,0.5393,-2.94,-3.81,-0.42,0.1308,0.0667
+all scenarios,Discount of equal strength,disc_for_g1p2,nearly always in the poor band (chance below 5%),400,0.1444,-0.56,-0.47,10.61,0.0774,0.0667
+alpha/rho below 0.4,Up 1 / up 2,g1p2,nearly always in the good band (chance above 95%),179,0.326,-0.24,-1.57,-12.19,0.0519,0.0413
+alpha/rho below 0.4,Up 1 / up 2,g1p2,in between,179,0.5375,-3.43,-8.84,-0.63,0.1395,0.0413
+alpha/rho below 0.4,Up 1 / up 2,g1p2,nearly always in the poor band (chance below 5%),179,0.1388,-1.06,-3.2,14.68,0.0804,0.0413
+alpha/rho below 0.4,Up 1 / up 3,g1p3,nearly always in the good band (chance above 95%),179,0.3378,-0.45,-2.91,-19.54,0.0613,0.0413
+alpha/rho below 0.4,Up 1 / up 3,g1p3,in between,179,0.5271,-4.52,-14.43,-0.28,0.2035,0.0413
+alpha/rho below 0.4,Up 1 / up 3,g1p3,nearly always in the poor band (chance below 5%),179,0.1305,-1.08,-4.46,26.69,0.0954,0.0413
+alpha/rho below 0.4,No move / up 2,g0p2,nearly always in the good band (chance above 95%),179,0.3284,0.84,-0.0,-19.22,0.0304,0.0413
+alpha/rho below 0.4,No move / up 2,g0p2,in between,179,0.5419,-4.6,-12.07,-0.29,0.18,0.0413
+alpha/rho below 0.4,No move / up 2,g0p2,nearly always in the poor band (chance below 5%),179,0.1282,-2.08,-4.66,30.53,0.0995,0.0413
+alpha/rho below 0.4,"Up 1 / up 2, band every year",ey_g1p2,nearly always in the good band (chance above 95%),179,0.3188,0.21,-0.18,-45.3,0.0414,0.0413
+alpha/rho below 0.4,"Up 1 / up 2, band every year",ey_g1p2,in between,179,0.5814,-3.63,-12.82,-14.75,0.1961,0.0413
+alpha/rho below 0.4,"Up 1 / up 2, band every year",ey_g1p2,nearly always in the poor band (chance below 5%),179,0.097,1.51,0.66,214.31,0.0913,0.0413
+alpha/rho below 0.4,Discount of equal strength,disc_for_g1p2,nearly always in the good band (chance above 95%),179,0.3294,-0.23,-1.81,-12.92,0.0548,0.0413
+alpha/rho below 0.4,Discount of equal strength,disc_for_g1p2,in between,179,0.5393,-2.86,-8.89,0.44,0.1627,0.0413
+alpha/rho below 0.4,Discount of equal strength,disc_for_g1p2,nearly always in the poor band (chance below 5%),179,0.1274,-0.39,-0.91,18.07,0.0599,0.0413
+alpha/rho 0.4 to 1,Up 1 / up 2,g1p2,nearly always in the good band (chance above 95%),81,0.3064,-0.03,-0.59,-13.28,0.0783,0.0751
+alpha/rho 0.4 to 1,Up 1 / up 2,g1p2,in between,81,0.5485,-7.54,-7.61,-4.73,0.1539,0.0751
+alpha/rho 0.4 to 1,Up 1 / up 2,g1p2,nearly always in the poor band (chance below 5%),81,0.1525,-6.66,-6.11,5.04,0.141,0.0751
+alpha/rho 0.4 to 1,Up 1 / up 3,g1p3,nearly always in the good band (chance above 95%),81,0.3184,-0.34,-1.37,-21.36,0.0831,0.0751
+alpha/rho 0.4 to 1,Up 1 / up 3,g1p3,in between,81,0.544,-11.33,-12.36,-6.66,0.2041,0.0751
+alpha/rho 0.4 to 1,Up 1 / up 3,g1p3,nearly always in the poor band (chance below 5%),81,0.1419,-9.43,-9.54,13.09,0.1759,0.0751
+alpha/rho 0.4 to 1,No move / up 2,g0p2,nearly always in the good band (chance above 95%),81,0.2913,8.06,4.19,-15.07,0.0252,0.0751
+alpha/rho 0.4 to 1,No move / up 2,g0p2,in between,81,0.5626,-8.46,-9.23,-2.71,0.1626,0.0751
+alpha/rho 0.4 to 1,No move / up 2,g0p2,nearly always in the poor band (chance below 5%),81,0.149,-7.74,-7.03,15.29,0.158,0.0751
+alpha/rho 0.4 to 1,"Up 1 / up 2, band every year",ey_g1p2,nearly always in the good band (chance above 95%),81,0.2971,2.24,1.07,-45.52,0.0639,0.0751
+alpha/rho 0.4 to 1,"Up 1 / up 2, band every year",ey_g1p2,in between,81,0.5959,-7.77,-11.8,-18.62,0.211,0.0751
+alpha/rho 0.4 to 1,"Up 1 / up 2, band every year",ey_g1p2,nearly always in the poor band (chance below 5%),81,0.1047,9.63,3.41,187.32,0.1096,0.0751
+alpha/rho 0.4 to 1,Discount of equal strength,disc_for_g1p2,nearly always in the good band (chance above 95%),81,0.3087,-0.06,-0.68,-10.46,0.08,0.0751
+alpha/rho 0.4 to 1,Discount of equal strength,disc_for_g1p2,in between,81,0.5479,-4.09,-5.54,-1.68,0.1419,0.0751
+alpha/rho 0.4 to 1,Discount of equal strength,disc_for_g1p2,nearly always in the poor band (chance below 5%),81,0.1506,-0.79,-0.71,9.62,0.0911,0.0751
+alpha/rho above 1,Up 1 / up 2,g1p2,nearly always in the good band (chance above 95%),140,0.3058,0.61,0.03,-11.8,0.0756,0.0782
+alpha/rho above 1,Up 1 / up 2,g1p2,in between,140,0.5342,-11.37,-3.38,-7.58,0.1265,0.0782
+alpha/rho above 1,Up 1 / up 2,g1p2,nearly always in the poor band (chance below 5%),140,0.163,-14.12,-3.7,-4.77,0.1328,0.0782
+alpha/rho above 1,Up 1 / up 3,g1p3,nearly always in the good band (chance above 95%),140,0.3101,0.71,-0.1,-19.4,0.0745,0.0782
+alpha/rho above 1,Up 1 / up 3,g1p3,in between,140,0.5345,-18.46,-5.82,-11.59,0.1588,0.0782
+alpha/rho above 1,Up 1 / up 3,g1p3,nearly always in the poor band (chance below 5%),140,0.1556,-21.61,-5.94,-6.43,0.1729,0.0782
+alpha/rho above 1,No move / up 2,g0p2,nearly always in the good band (chance above 95%),140,0.2937,22.36,3.75,-7.57,0.0141,0.0782
+alpha/rho above 1,No move / up 2,g0p2,in between,140,0.5503,-9.9,-3.6,0.08,0.1233,0.0782
+alpha/rho above 1,No move / up 2,g0p2,nearly always in the poor band (chance below 5%),140,0.1602,-16.09,-4.3,5.81,0.1452,0.0782
+alpha/rho above 1,"Up 1 / up 2, band every year",ey_g1p2,nearly always in the good band (chance above 95%),139,0.2992,4.58,0.91,-38.77,0.0597,0.0782
+alpha/rho above 1,"Up 1 / up 2, band every year",ey_g1p2,in between,139,0.5739,-12.24,-6.23,-18.09,0.1795,0.0782
+alpha/rho above 1,"Up 1 / up 2, band every year",ey_g1p2,nearly always in the poor band (chance below 5%),139,0.127,23.53,2.64,156.15,0.0644,0.0782
+alpha/rho above 1,Discount of equal strength,disc_for_g1p2,nearly always in the good band (chance above 95%),140,0.3042,0.28,-0.02,-5.02,0.0771,0.0782
+alpha/rho above 1,Discount of equal strength,disc_for_g1p2,in between,140,0.5334,-2.48,-1.21,-0.61,0.1024,0.0782
+alpha/rho above 1,Discount of equal strength,disc_for_g1p2,nearly always in the poor band (chance below 5%),140,0.166,-0.58,-0.19,3.51,0.0834,0.0782
+data-consistent scenarios (alpha/rho set from SHRP 2),Up 1 / up 2,g1p2,nearly always in the good band (chance above 95%),100,0.3229,-0.22,-1.32,-12.75,0.0542,0.0459
+data-consistent scenarios (alpha/rho set from SHRP 2),Up 1 / up 2,g1p2,in between,100,0.5409,-3.47,-7.39,-0.5,0.1336,0.0459
+data-consistent scenarios (alpha/rho set from SHRP 2),Up 1 / up 2,g1p2,nearly always in the poor band (chance below 5%),100,0.1396,-1.37,-3.25,13.8,0.0846,0.0459
+data-consistent scenarios (alpha/rho set from SHRP 2),Up 1 / up 3,g1p3,nearly always in the good band (chance above 95%),100,0.3315,-0.45,-2.55,-20.29,0.0626,0.0459
+data-consistent scenarios (alpha/rho set from SHRP 2),Up 1 / up 3,g1p3,in between,100,0.5292,-4.58,-11.41,-0.06,0.1942,0.0459
+data-consistent scenarios (alpha/rho set from SHRP 2),Up 1 / up 3,g1p3,nearly always in the poor band (chance below 5%),100,0.1316,-1.56,-4.45,25.94,0.0961,0.0459
+data-consistent scenarios (alpha/rho set from SHRP 2),No move / up 2,g0p2,nearly always in the good band (chance above 95%),100,0.3248,1.03,0.16,-19.58,0.0288,0.0459
+data-consistent scenarios (alpha/rho set from SHRP 2),No move / up 2,g0p2,in between,100,0.5433,-4.74,-10.19,-0.04,0.1689,0.0459
+data-consistent scenarios (alpha/rho set from SHRP 2),No move / up 2,g0p2,nearly always in the poor band (chance below 5%),100,0.1318,-2.08,-4.96,29.23,0.1021,0.0459
+data-consistent scenarios (alpha/rho set from SHRP 2),"Up 1 / up 2, band every year",ey_g1p2,nearly always in the good band (chance above 95%),100,0.3163,0.38,-0.04,-48.44,0.0417,0.0459
+data-consistent scenarios (alpha/rho set from SHRP 2),"Up 1 / up 2, band every year",ey_g1p2,in between,100,0.5792,-3.69,-11.0,-14.71,0.1924,0.0459
+data-consistent scenarios (alpha/rho set from SHRP 2),"Up 1 / up 2, band every year",ey_g1p2,nearly always in the poor band (chance below 5%),100,0.1013,2.3,1.03,205.19,0.0873,0.0459
+data-consistent scenarios (alpha/rho set from SHRP 2),Discount of equal strength,disc_for_g1p2,nearly always in the good band (chance above 95%),100,0.3261,-0.19,-1.26,-13.39,0.0548,0.0459
+data-consistent scenarios (alpha/rho set from SHRP 2),Discount of equal strength,disc_for_g1p2,in between,100,0.5464,-2.83,-7.05,0.44,0.1503,0.0459
+data-consistent scenarios (alpha/rho set from SHRP 2),Discount of equal strength,disc_for_g1p2,nearly always in the poor band (chance below 5%),100,0.1274,-0.43,-0.82,17.26,0.0657,0.0459
+wide scenarios,Up 1 / up 2,g1p2,nearly always in the good band (chance above 95%),300,0.3117,0.02,-0.29,-12.15,0.0709,0.0702
+wide scenarios,Up 1 / up 2,g1p2,in between,300,0.5372,-8.65,-5.29,-5.33,0.1352,0.0702
+wide scenarios,Up 1 / up 2,g1p2,nearly always in the poor band (chance below 5%),300,0.1524,-8.89,-4.26,2.57,0.1246,0.0702
+wide scenarios,Up 1 / up 3,g1p3,nearly always in the good band (chance above 95%),300,0.3192,-0.14,-0.64,-19.58,0.0725,0.0702
+wide scenarios,Up 1 / up 3,g1p3,in between,300,0.5353,-12.71,-8.91,-7.2,0.1809,0.0702
+wide scenarios,Up 1 / up 3,g1p3,nearly always in the poor band (chance below 5%),300,0.1436,-12.42,-6.58,8.18,0.1635,0.0702
+wide scenarios,No move / up 2,g0p2,nearly always in the good band (chance above 95%),300,0.3009,10.62,3.06,-12.43,0.0204,0.0702
+wide scenarios,No move / up 2,g0p2,in between,300,0.5502,-8.35,-6.18,-0.62,0.1438,0.0702
+wide scenarios,No move / up 2,g0p2,nearly always in the poor band (chance below 5%),300,0.1475,-10.16,-5.01,11.36,0.1372,0.0702
+wide scenarios,"Up 1 / up 2, band every year",ey_g1p2,nearly always in the good band (chance above 95%),299,0.304,2.73,0.7,-40.8,0.0567,0.0701
+wide scenarios,"Up 1 / up 2, band every year",ey_g1p2,in between,299,0.5823,-7.53,-9.61,-17.41,0.194,0.0701
+wide scenarios,"Up 1 / up 2, band every year",ey_g1p2,nearly always in the poor band (chance below 5%),299,0.1101,11.23,2.16,179.22,0.0836,0.0701
+wide scenarios,Discount of equal strength,disc_for_g1p2,nearly always in the good band (chance above 95%),300,0.3125,0.01,-0.28,-8.3,0.0732,0.0702
+wide scenarios,Discount of equal strength,disc_for_g1p2,in between,300,0.5359,-2.94,-3.04,-0.6,0.1241,0.0702
+wide scenarios,Discount of equal strength,disc_for_g1p2,nearly always in the poor band (chance below 5%),300,0.1473,-0.58,-0.38,7.68,0.0803,0.0702

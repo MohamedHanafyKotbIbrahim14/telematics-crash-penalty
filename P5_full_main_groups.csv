@@ -1,0 +1,97 @@
+group,scenarios_in_group,rule,rule_code,scenarios,crash_change_pct_median,share_fewer_crashes_than_traditional,crashes_avoided_per_1000_median,harsh_events_change_pct_median,claims_plus_care_change_pct_median,share_lower_claims_plus_care,pricing_error_vs_traditional_median,mean_step_per_crash_year_median,mean_step_per_crash_free_year_median,drivers_nearly_always_good_band_median,drivers_nearly_always_poor_band_median,share_fewest_crashes_of_the_five,share_lowest_total_cost_of_the_five,premium_change_pct_median_nearly_always_good_band,premium_change_pct_median_in_between,premium_change_pct_median_nearly_always_poor_band
+all scenarios,400,Up 1 / up 2,g1p2,400,-4.54,1.0,3.27,-4.63,-2.74,0.892,0.884,1.438,,0.315,0.148,0.013,0.276,-12.28,-3.86,7.2
+all scenarios,400,Up 1 / up 3,g1p3,400,-6.39,1.0,4.55,-7.41,-3.5,0.812,0.908,1.817,,0.323,0.14,0.872,0.694,-19.74,-5.07,16.36
+all scenarios,400,No move / up 2,g0p2,400,-2.24,0.895,1.66,-5.47,-0.51,0.662,1.306,0.811,,0.306,0.145,0.185,0.025,-14.91,-0.49,16.41
+all scenarios,400,"Up 1 / up 2, band every year",ey_g1p2,399,-1.91,0.799,1.55,-3.33,1.02,0.351,1.665,1.436,-0.608,0.307,0.108,0.038,0.0,-42.92,-16.58,184.12
+all scenarios,400,Discount of equal strength,disc_for_g1p2,400,-1.7,1.0,1.27,-1.89,-1.0,0.915,0.974,,,0.317,0.144,0.06,0.246,-9.83,-0.42,10.61
+all scenarios,400,Control: care does not change the braking count,g1p2_nocare,400,-2.38,0.87,1.66,,-1.64,0.855,0.893,1.482,,0.32,0.136,,,,,
+all scenarios,400,Control: band drawn at random,coin_g1p2,400,-2.66,0.92,1.79,,-1.86,0.938,0.867,1.492,,,,,,,,
+all scenarios,400,Up 2 for everyone,plus2,400,-3.86,0.853,2.77,,-2.82,0.855,0.792,2.0,,,,,,,,
+all scenarios,400,Up 1 / up 2 if braking were yearly luck,g1p2_luck,400,-5.42,1.0,3.83,-4.03,-3.58,0.935,0.826,1.464,,0.0,0.0,,,,,
+all scenarios,400,No move / up 2 if braking were yearly luck,g0p2_luck,400,-4.84,1.0,3.72,-4.04,-3.39,0.912,0.964,0.924,,0.0,0.0,,,,,
+all scenarios,400,Up 1 / up 2 in the earlier model,g1p2_earlier,400,-4.06,1.0,2.77,,-2.86,0.965,0.845,1.482,,,,,,,,
+all scenarios,400,No move / up 2 in the earlier model,g0p2_earlier,400,-3.17,1.0,2.36,,-2.26,0.953,0.992,0.967,,,,,,,,
+alpha/rho below 0.4,179,Up 1 / up 2,g1p2,179,-2.05,1.0,1.85,-5.96,-0.47,0.76,0.949,1.42,,0.326,0.139,0.022,0.536,-12.19,-0.63,14.68
+alpha/rho below 0.4,179,Up 1 / up 3,g1p3,179,-2.85,1.0,2.54,-9.17,-0.29,0.592,1.014,1.781,,0.338,0.131,0.76,0.413,-19.54,-0.28,26.69
+alpha/rho below 0.4,179,No move / up 2,g0p2,179,-2.37,1.0,1.99,-7.49,-0.31,0.615,1.365,0.791,,0.328,0.128,0.402,0.056,-19.22,-0.29,30.53
+alpha/rho below 0.4,179,"Up 1 / up 2, band every year",ey_g1p2,179,-1.65,0.966,1.5,-6.28,1.22,0.196,1.71,1.403,-0.621,0.319,0.097,0.084,0.0,-45.3,-14.75,214.31
+alpha/rho below 0.4,179,Discount of equal strength,disc_for_g1p2,179,-1.72,1.0,1.36,-4.91,-0.45,0.81,0.982,,,0.329,0.127,0.089,0.458,-12.92,0.44,18.07
+alpha/rho below 0.4,179,Control: care does not change the braking count,g1p2_nocare,179,-0.27,0.749,0.15,,-0.14,0.726,0.944,1.489,,0.323,0.134,,,,,
+alpha/rho below 0.4,179,Control: band drawn at random,coin_g1p2,179,-0.35,0.838,0.17,,-0.2,0.866,0.919,1.492,,,,,,,,
+alpha/rho below 0.4,179,Up 2 for everyone,plus2,179,-0.39,0.715,0.23,,-0.22,0.726,0.861,2.0,,,,,,,,
+alpha/rho below 0.4,179,Up 1 / up 2 if braking were yearly luck,g1p2_luck,179,-2.56,1.0,2.19,-6.86,-0.76,0.855,0.897,1.439,,0.0,0.0,,,,,
+alpha/rho below 0.4,179,No move / up 2 if braking were yearly luck,g0p2_luck,179,-3.83,1.0,3.19,-9.36,-1.26,0.804,1.097,0.842,,0.0,0.0,,,,,
+alpha/rho below 0.4,179,Up 1 / up 2 in the earlier model,g1p2_earlier,179,-1.57,1.0,1.34,,-0.59,0.922,0.906,1.476,,,,,,,,
+alpha/rho below 0.4,179,No move / up 2 in the earlier model,g0p2_earlier,179,-2.24,1.0,1.9,,-0.98,0.894,1.083,0.944,,,,,,,,
+alpha/rho 0.4 to 1,81,Up 1 / up 2,g1p2,81,-5.08,1.0,3.83,-6.49,-3.57,1.0,0.858,1.431,,0.306,0.152,0.0,0.136,-13.28,-4.73,5.04
+alpha/rho 0.4 to 1,81,Up 1 / up 3,g1p3,81,-7.71,1.0,5.08,-9.91,-4.93,0.975,0.861,1.794,,0.318,0.142,0.926,0.815,-21.36,-6.66,13.09
+alpha/rho 0.4 to 1,81,No move / up 2,g0p2,81,-3.36,0.951,2.47,-7.42,-1.59,0.877,1.213,0.819,,0.291,0.149,0.025,0.0,-15.07,-2.71,15.29
+alpha/rho 0.4 to 1,81,"Up 1 / up 2, band every year",ey_g1p2,81,-2.75,0.691,1.94,-3.55,0.74,0.42,1.707,1.434,-0.605,0.297,0.105,0.0,0.0,-45.52,-18.62,187.32
+alpha/rho 0.4 to 1,81,Discount of equal strength,disc_for_g1p2,81,-2.48,1.0,2.04,-2.94,-1.71,1.0,0.965,,,0.309,0.151,0.086,0.185,-10.46,-1.68,9.62
+alpha/rho 0.4 to 1,81,Control: care does not change the braking count,g1p2_nocare,81,-2.96,0.926,1.94,,-2.1,0.901,0.876,1.479,,0.319,0.134,,,,,
+alpha/rho 0.4 to 1,81,Control: band drawn at random,coin_g1p2,81,-3.42,0.963,2.34,,-2.6,0.988,0.853,1.491,,,,,,,,
+alpha/rho 0.4 to 1,81,Up 2 for everyone,plus2,81,-5.29,0.914,3.36,,-4.01,0.901,0.776,2.0,,,,,,,,
+alpha/rho 0.4 to 1,81,Up 1 / up 2 if braking were yearly luck,g1p2_luck,81,-5.97,1.0,4.69,-5.63,-4.51,1.0,0.814,1.455,,0.0,0.0,,,,,
+alpha/rho 0.4 to 1,81,No move / up 2 if braking were yearly luck,g0p2_luck,81,-6.11,1.0,4.77,-5.31,-4.52,1.0,0.925,0.913,,0.0,0.0,,,,,
+alpha/rho 0.4 to 1,81,Up 1 / up 2 in the earlier model,g1p2_earlier,81,-4.69,1.0,3.43,,-3.57,1.0,0.832,1.479,,,,,,,,
+alpha/rho 0.4 to 1,81,No move / up 2 in the earlier model,g0p2_earlier,81,-4.0,1.0,2.91,,-2.91,1.0,0.969,0.964,,,,,,,,
+alpha/rho above 1,140,Up 1 / up 2,g1p2,140,-8.17,1.0,5.54,-3.36,-6.98,1.0,0.778,1.445,,0.306,0.163,0.007,0.022,-11.8,-7.58,-4.77
+alpha/rho above 1,140,Up 1 / up 3,g1p3,140,-12.9,1.0,8.24,-5.57,-10.93,1.0,0.707,1.837,,0.31,0.156,0.986,0.986,-19.4,-11.59,-6.43
+alpha/rho above 1,140,No move / up 2,g0p2,140,-1.6,0.729,1.09,-3.54,-0.58,0.6,1.303,0.821,,0.294,0.16,0.0,0.0,-7.57,0.08,5.81
+alpha/rho above 1,140,"Up 1 / up 2, band every year",ey_g1p2,139,-2.55,0.647,1.39,-1.76,-0.4,0.511,1.569,1.465,-0.594,0.299,0.127,0.0,0.0,-38.77,-18.09,156.15
+alpha/rho above 1,140,Discount of equal strength,disc_for_g1p2,140,-1.38,1.0,0.93,-0.62,-1.13,1.0,0.972,,,0.304,0.166,0.007,0.007,-5.02,-0.61,3.51
+alpha/rho above 1,140,Control: care does not change the braking count,g1p2_nocare,140,-7.08,0.993,4.62,,-6.03,0.993,0.798,1.461,,0.313,0.14,,,,,
+alpha/rho above 1,140,Control: band drawn at random,coin_g1p2,140,-7.42,1.0,5.01,,-6.41,1.0,0.769,1.492,,,,,,,,
+alpha/rho above 1,140,Up 2 for everyone,plus2,140,-12.53,0.993,8.33,,-10.84,0.993,0.637,2.0,,,,,,,,
+alpha/rho above 1,140,Up 1 / up 2 if braking were yearly luck,g1p2_luck,140,-9.07,1.0,6.11,-2.39,-7.95,1.0,0.729,1.476,,0.0,0.0,,,,,
+alpha/rho above 1,140,No move / up 2 if braking were yearly luck,g0p2_luck,140,-5.35,1.0,3.83,-1.58,-4.83,1.0,0.846,0.963,,0.0,0.0,,,,,
+alpha/rho above 1,140,Up 1 / up 2 in the earlier model,g1p2_earlier,140,-8.21,1.0,5.59,,-7.28,1.0,0.747,1.486,,,,,,,,
+alpha/rho above 1,140,No move / up 2 in the earlier model,g0p2_earlier,140,-3.66,1.0,2.52,,-3.33,1.0,0.897,0.979,,,,,,,,
+braking spread below its median,200,Up 1 / up 2,g1p2,200,-4.87,1.0,3.37,-5.06,-3.12,0.895,0.876,1.431,,0.312,0.144,0.015,0.281,-12.01,-4.42,6.73
+braking spread below its median,200,Up 1 / up 3,g1p3,200,-7.07,1.0,4.59,-8.5,-3.61,0.84,0.891,1.793,,0.321,0.133,0.905,0.724,-19.4,-5.8,15.5
+braking spread below its median,200,No move / up 2,g0p2,200,-2.71,0.885,1.73,-5.91,-0.61,0.67,1.275,0.793,,0.303,0.134,0.146,0.035,-14.28,-1.21,15.04
+braking spread below its median,200,"Up 1 / up 2, band every year",ey_g1p2,199,-2.56,0.839,1.85,-4.74,0.67,0.402,1.629,1.423,-0.612,0.305,0.099,0.04,0.0,-40.24,-16.34,189.27
+braking spread below its median,200,Discount of equal strength,disc_for_g1p2,200,-1.8,1.0,1.24,-2.58,-1.09,0.91,0.972,,,0.314,0.133,0.06,0.206,-8.99,-0.66,9.56
+braking spread below its median,200,Control: care does not change the braking count,g1p2_nocare,200,-2.58,0.885,1.73,,-1.79,0.865,0.885,1.482,,0.318,0.131,,,,,
+braking spread below its median,200,Control: band drawn at random,coin_g1p2,200,-3.03,0.925,1.81,,-2.09,0.935,0.863,1.492,,,,,,,,
+braking spread below its median,200,Up 2 for everyone,plus2,200,-4.31,0.875,2.93,,-3.12,0.86,0.782,2.0,,,,,,,,
+braking spread below its median,200,Up 1 / up 2 if braking were yearly luck,g1p2_luck,200,-5.86,1.0,3.86,-4.49,-3.88,0.92,0.818,1.459,,0.0,0.0,,,,,
+braking spread below its median,200,No move / up 2 if braking were yearly luck,g0p2_luck,200,-5.17,1.0,3.68,-4.79,-3.6,0.915,0.949,0.911,,0.0,0.0,,,,,
+braking spread below its median,200,Up 1 / up 2 in the earlier model,g1p2_earlier,200,-4.77,1.0,2.98,,-3.16,0.955,0.834,1.478,,,,,,,,
+braking spread below its median,200,No move / up 2 in the earlier model,g0p2_earlier,200,-3.57,1.0,2.6,,-2.59,0.94,0.977,0.961,,,,,,,,
+braking spread above its median,200,Up 1 / up 2,g1p2,200,-4.17,1.0,3.26,-4.09,-2.37,0.89,0.89,1.445,,0.318,0.154,0.01,0.27,-12.67,-3.54,7.48
+braking spread above its median,200,Up 1 / up 3,g1p3,200,-5.8,1.0,4.42,-6.72,-2.95,0.785,0.932,1.84,,0.325,0.147,0.84,0.665,-20.72,-4.28,16.73
+braking spread above its median,200,No move / up 2,g0p2,200,-1.97,0.905,1.54,-4.9,-0.49,0.655,1.32,0.833,,0.31,0.149,0.225,0.015,-16.06,0.04,18.05
+braking spread above its median,200,"Up 1 / up 2, band every year",ey_g1p2,200,-1.27,0.76,0.98,-2.18,1.18,0.3,1.713,1.446,-0.603,0.31,0.118,0.035,0.0,-46.88,-16.85,179.67
+braking spread above its median,200,Discount of equal strength,disc_for_g1p2,200,-1.56,1.0,1.28,-1.66,-0.9,0.92,0.976,,,0.319,0.15,0.06,0.285,-10.71,-0.28,11.34
+braking spread above its median,200,Control: care does not change the braking count,g1p2_nocare,200,-1.99,0.855,1.49,,-1.37,0.845,0.902,1.482,,0.322,0.14,,,,,
+braking spread above its median,200,Control: band drawn at random,coin_g1p2,200,-2.34,0.915,1.77,,-1.66,0.94,0.875,1.491,,,,,,,,
+braking spread above its median,200,Up 2 for everyone,plus2,200,-3.49,0.83,2.63,,-2.28,0.85,0.799,2.0,,,,,,,,
+braking spread above its median,200,Up 1 / up 2 if braking were yearly luck,g1p2_luck,200,-5.04,1.0,3.82,-3.56,-3.0,0.95,0.833,1.469,,0.0,0.0,,,,,
+braking spread above its median,200,No move / up 2 if braking were yearly luck,g0p2_luck,200,-4.59,1.0,3.76,-3.59,-3.04,0.91,0.98,0.935,,0.0,0.0,,,,,
+braking spread above its median,200,Up 1 / up 2 in the earlier model,g1p2_earlier,200,-3.65,1.0,2.68,,-2.31,0.975,0.852,1.484,,,,,,,,
+braking spread above its median,200,No move / up 2 in the earlier model,g0p2_earlier,200,-2.78,1.0,2.23,,-1.87,0.965,1.013,0.971,,,,,,,,
+data-consistent scenarios (alpha/rho set from SHRP 2),100,Up 1 / up 2,g1p2,100,-2.16,1.0,1.88,-4.91,-0.78,0.87,0.942,1.436,,0.323,0.14,0.0,0.52,-12.75,-0.5,13.8
+data-consistent scenarios (alpha/rho set from SHRP 2),100,Up 1 / up 3,g1p3,100,-2.89,1.0,2.57,-7.09,-0.52,0.71,1.004,1.821,,0.332,0.132,0.77,0.49,-20.29,-0.06,25.94
+data-consistent scenarios (alpha/rho set from SHRP 2),100,No move / up 2,g0p2,100,-2.34,1.0,1.96,-7.12,-0.45,0.73,1.36,0.825,,0.325,0.132,0.34,0.08,-19.58,-0.04,29.23
+data-consistent scenarios (alpha/rho set from SHRP 2),100,"Up 1 / up 2, band every year",ey_g1p2,100,-1.59,0.95,1.41,-4.46,1.09,0.18,1.738,1.421,-0.613,0.316,0.101,0.03,0.0,-48.44,-14.71,205.19
+data-consistent scenarios (alpha/rho set from SHRP 2),100,Discount of equal strength,disc_for_g1p2,100,-1.74,1.0,1.46,-4.0,-0.56,0.94,0.98,,,0.326,0.127,0.07,0.42,-13.39,0.44,17.26
+data-consistent scenarios (alpha/rho set from SHRP 2),100,Control: care does not change the braking count,g1p2_nocare,100,-0.42,0.77,0.31,,-0.21,0.74,0.938,1.489,,0.321,0.135,,,,,
+data-consistent scenarios (alpha/rho set from SHRP 2),100,Control: band drawn at random,coin_g1p2,100,-0.51,0.87,0.41,,-0.33,0.91,0.918,1.492,,,,,,,,
+data-consistent scenarios (alpha/rho set from SHRP 2),100,Up 2 for everyone,plus2,100,-0.64,0.74,0.45,,-0.34,0.74,0.858,2.0,,,,,,,,
+data-consistent scenarios (alpha/rho set from SHRP 2),100,Up 1 / up 2 if braking were yearly luck,g1p2_luck,100,-2.69,1.0,2.22,-5.59,-1.11,0.96,0.891,1.452,,0.0,0.0,,,,,
+data-consistent scenarios (alpha/rho set from SHRP 2),100,No move / up 2 if braking were yearly luck,g0p2_luck,100,-3.85,1.0,3.21,-7.53,-1.42,0.92,1.078,0.872,,0.0,0.0,,,,,
+data-consistent scenarios (alpha/rho set from SHRP 2),100,Up 1 / up 2 in the earlier model,g1p2_earlier,100,-1.59,1.0,1.31,,-0.84,0.98,0.903,1.48,,,,,,,,
+data-consistent scenarios (alpha/rho set from SHRP 2),100,No move / up 2 in the earlier model,g0p2_earlier,100,-2.26,1.0,1.94,,-1.05,0.97,1.077,0.954,,,,,,,,
+wide scenarios,300,Up 1 / up 2,g1p2,300,-6.12,1.0,3.88,-4.62,-4.3,0.9,0.837,1.438,,0.312,0.152,0.017,0.194,-12.15,-5.33,2.57
+wide scenarios,300,Up 1 / up 3,g1p3,300,-8.71,1.0,5.69,-7.49,-6.06,0.847,0.823,1.817,,0.319,0.144,0.906,0.763,-19.58,-7.2,8.18
+wide scenarios,300,No move / up 2,g0p2,300,-2.1,0.86,1.54,-5.3,-0.61,0.64,1.295,0.811,,0.301,0.148,0.134,0.007,-12.43,-0.62,11.36
+wide scenarios,300,"Up 1 / up 2, band every year",ey_g1p2,299,-2.1,0.749,1.61,-2.88,0.87,0.408,1.645,1.441,-0.607,0.304,0.11,0.04,0.0,-40.8,-17.41,179.22
+wide scenarios,300,Discount of equal strength,disc_for_g1p2,300,-1.67,1.0,1.24,-1.57,-1.09,0.907,0.972,,,0.313,0.147,0.057,0.187,-8.3,-0.6,7.68
+wide scenarios,300,Control: care does not change the braking count,g1p2_nocare,300,-4.17,0.903,2.31,,-3.06,0.893,0.852,1.476,,0.318,0.136,,,,,
+wide scenarios,300,Control: band drawn at random,coin_g1p2,300,-4.58,0.937,2.62,,-3.56,0.947,0.832,1.492,,,,,,,,
+wide scenarios,300,Up 2 for everyone,plus2,300,-7.14,0.89,3.97,,-5.3,0.893,0.738,2.0,,,,,,,,
+wide scenarios,300,Up 1 / up 2 if braking were yearly luck,g1p2_luck,300,-6.83,1.0,4.71,-3.77,-5.12,0.927,0.787,1.466,,0.0,0.0,,,,,
+wide scenarios,300,No move / up 2 if braking were yearly luck,g0p2_luck,300,-5.18,1.0,3.88,-3.48,-3.84,0.91,0.904,0.938,,0.0,0.0,,,,,
+wide scenarios,300,Up 1 / up 2 in the earlier model,g1p2_earlier,300,-5.94,1.0,3.57,,-4.52,0.96,0.806,1.482,,,,,,,,
+wide scenarios,300,No move / up 2 in the earlier model,g0p2_earlier,300,-3.4,1.0,2.51,,-2.63,0.947,0.944,0.969,,,,,,,,

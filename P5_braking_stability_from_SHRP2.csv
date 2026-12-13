@@ -1,0 +1,5 @@
+drivers,number_of_drivers,harsh_events,days_between_early_and_late_trips_median,spread_between_drivers_over_the_study,part_that_lasts,share_that_lasts,share_that_lasts_rank_check,share_that_lasts_95_low,share_that_lasts_95_high,spread_95_low,spread_95_high,rank_check_95_low,rank_check_95_high
+all drivers with 4 or more sampled trips,2756,4000,171,0.904,0.827,0.915,0.916,0.847,0.96,0.777,1.072,0.789,1.02
+drivers with 6 or more sampled trips,2397,3885,177,0.885,0.811,0.916,0.917,,,,,,
+early and late divided at the middle of the driver's time in the study,2756,4000,195,0.904,0.791,0.875,0.813,,,,,,
+drivers without a crash or near-crash in the file,679,264,142,0.793,0.883,1.113,1.416,,,,,,

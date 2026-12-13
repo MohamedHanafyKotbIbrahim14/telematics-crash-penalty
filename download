@@ -1,0 +1,18 @@
+# Licensed SHRP 2 data: never add these to the repository
+SHRP2_merged_P4.csv
+*SHRP2_merged*.csv
+drivers.csv
+**/drivers.csv
+
+# Folders that the notebook writes next to itself (P5_v2_outputs holds the driver table)
+P5_v2_outputs/
+P5_v2_code/
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db

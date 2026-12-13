@@ -1,0 +1,236 @@
+Numbers quoted in the paper, from the stored results of this run
+written 2026-12-13 12:33 by p5_paper_numbers.py | results: /Users/mohamedhanafykotbibrahim/Desktop/SDG/CODE/P5_v2_outputs/main_full_200nodes_30events_stable0.9_withbraking
+Aggregates only. Percentages are changes against the traditional rule unless a line says otherwise.
+
+======================================================================================================================
+1. Sections 4.1 and 4.2, supplement S2.1: drivers, crashes and time in the study
+  from: calibration/drivers.csv (step 1)
+----------------------------------------------------------------------------------------------------------------------
+drivers in the extract: 3,110; with a trip day, so with time in the study: 3,085
+crashes of these drivers: 1,765; at fault: 1,489; drivers with a crash: 1,055
+time in the study: 3,493.1 driver-years by study month (median 1.000 years), 3,692.8 by day in the study with the factor (n+1)/n (median 1.066)
+crashes per driver-year: all 0.5053 and 0.4780; at fault 0.4263 and 0.4032 (first by study month, then by day)
+severity not recovered for 58 of the 1,055 drivers with a crash; they are left out
+the other 1,663.0 crashes: low-risk tire strikes 48.3%, minor 40.5%, severe 11.2%
+  at-fault share among the drivers with exactly one crash, low-risk tire strike: 92.4% (289 drivers)
+  at-fault share among the drivers with exactly one crash, minor: 70.4% (277 drivers)
+  at-fault share among the drivers with exactly one crash, severe: 53.4% (103 drivers)
+  minor or severe, any fault      859.5 crashes; per driver-year 0.2520 by study month and 0.2381 by day
+  severe, any fault               185.5 crashes; per driver-year 0.0544 by study month and 0.0514 by day
+  at-fault minor or severe        573.5 crashes; per driver-year 0.1682 by study month and 0.1589 by day
+  at-fault severe                  99.1 crashes; per driver-year 0.0290 by study month and 0.0274 by day
+drivers whose trips have a distance and a braking count: 3,064; harsh-braking events 4,058; distance 1,351,692 km; trips per driver, median 10
+
+======================================================================================================================
+2. Section 4.2 and Table 4: rating classes and the variance of the hidden risk
+  from: parts 00 and 01 of the solver, run on the data file
+----------------------------------------------------------------------------------------------------------------------
+drivers in the crash regression: 3,042; at-fault crashes 1,459; driver-years 3,439.2
+variance of the hidden risk (psi): 1.6036; the fit converged: True
+crash rates of the five rating classes relative to the average: 0.772, 0.814, 0.872, 1.231, 1.321
+drivers in each class: 654, 604, 571, 611, 602 (shares 0.215, 0.199, 0.188, 0.201, 0.198)
+
+======================================================================================================================
+3. Section 4.3, supplement S2.2 and Table S1: harsh braking and crash risk
+  from: calibration/P5_calibration_from_SHRP2.csv (step 1); fitted again here without rounding
+----------------------------------------------------------------------------------------------------------------------
+braking rate crashes counted                      drivers crashes       b   95% interval   kappa  spread per 100 km  a year
+per km       at-fault crashes, all severities       3,064   1,489   0.317   0.20 to 0.45   0.150   1.433     0.1477    29.7
+               the same without rounding                           0.3175                 0.1501  1.4330    0.14774   29.72   -> two decimals: b 0.32, kappa 0.15, spread 1.43
+per km       minor and severe crashes, any fault    3,006     859   0.395   0.30 to 0.50   0.261   1.372     0.1459    29.3
+               the same without rounding                           0.3953                 0.2610  1.3724    0.14589   29.35   -> two decimals: b 0.40, kappa 0.26, spread 1.37
+per km       severe crashes, any fault              3,006     184   0.348   0.15 to 0.55   0.085   1.545     0.1408    28.3
+               the same without rounding                           0.3483                 0.0855  1.5452    0.14079   28.32   -> two decimals: b 0.35, kappa 0.09, spread 1.55
+adjusted     at-fault crashes, all severities       3,057   1,489   0.488   0.35 to 0.65   0.172   0.917     0.1812    36.5
+               the same without rounding                           0.4881                 0.1715  0.9165    0.18122   36.46   -> two decimals: b 0.49, kappa 0.17, spread 0.92
+adjusted     minor and severe crashes, any fault    2,999     859   0.557   0.40 to 0.70   0.278   0.876     0.1777    35.7
+               the same without rounding                           0.5571                 0.2781  0.8756    0.17771   35.75   -> two decimals: b 0.56, kappa 0.28, spread 0.88
+adjusted     severe crashes, any fault              2,999     184   0.522   0.25 to 0.75   0.106   1.035     0.1689    34.0
+               the same without rounding                           0.5222                 0.1058  1.0353    0.16890   33.98   -> two decimals: b 0.52, kappa 0.11, spread 1.04
+the fit made here and the stored table differ by at most 0.0005 (0.0005 or less is rounding alone)
+over the six fits: kappa 0.0855 to 0.2781; spread 0.8756 to 1.5452
+first row (at-fault crashes, rate per km): a braking rate twice as high goes with 24.6% more crashes (95% interval 14.9% to 36.6%)
+a driver one standard deviation above the median brakes harshly exp(sqrt(spread)) times as often: 3.31, 3.23, 3.47, 2.61, 2.55, 2.77 over the six fits
+
+======================================================================================================================
+4. Section 4.3, supplement S2.3, Figure 2 and Table 4: the share of the braking spread that lasts
+  from: calibration/P5_braking_stability_from_SHRP2.csv (step 1); the groups of drivers from step 8
+----------------------------------------------------------------------------------------------------------------------
+all drivers with 4 or more sampled trips: 2,756 drivers
+    spread common to odd and even trips 0.904; to early and late trips 0.827; share that lasts 0.915 (95% interval 0.847 to 0.960); early and late trips 171 days apart at the median
+    check without a model (ratio of rank correlations) 0.916 (95% interval 0.789 to 1.020)
+drivers with 6 or more sampled trips: 2,397 drivers
+    spread common to odd and even trips 0.885; to early and late trips 0.811; share that lasts 0.916; early and late trips 177 days apart at the median
+    check without a model (ratio of rank correlations) 0.917
+early and late divided at the middle of the driver's time in the study: 2,756 drivers
+    spread common to odd and even trips 0.904; to early and late trips 0.791; share that lasts 0.875; early and late trips 195 days apart at the median
+    check without a model (ratio of rank correlations) 0.813
+drivers without a crash or near-crash in the file: 679 drivers
+    spread common to odd and even trips 0.793; to early and late trips 0.883; share that lasts 1.113; early and late trips 142 days apart at the median
+    check without a model (ratio of rank correlations) 1.416
+
+drivers grouped by their harsh-braking events on one half of their trips: events per 100 km on the other half (95% interval);
+each half takes its turn (calibration/P5_braking_by_half_from_SHRP2.csv, step 8)
+  early and late trips, 171 days apart at the median:
+            no event: about 1,686 drivers (61.2%), 0.228 per 100 km (0.197 to 0.276)
+             1 event: about   639 drivers (23.2%), 0.270 per 100 km (0.247 to 0.295); 1.18 times the rate of drivers with no event (0.96 to 1.42)
+            2 events: about   250 drivers (9.1%), 0.392 per 100 km (0.346 to 0.446); 1.72 times the rate of drivers with no event (1.40 to 2.12)
+    3 or more events: about   182 drivers (6.6%), 0.620 per 100 km (0.536 to 0.708); 2.71 times the rate of drivers with no event (2.14 to 3.37)
+  odd and even trips, 17 days apart at the median:
+            no event: about 1,678 drivers (60.9%), 0.201 per 100 km (0.186 to 0.217)
+             1 event: about   644 drivers (23.4%), 0.269 per 100 km (0.247 to 0.294); 1.34 times the rate of drivers with no event (1.19 to 1.50)
+            2 events: about   249 drivers (9.0%), 0.370 per 100 km (0.330 to 0.419); 1.84 times the rate of drivers with no event (1.59 to 2.14)
+    3 or more events: about   186 drivers (6.7%), 0.754 per 100 km (0.605 to 0.962); 3.75 times the rate of drivers with no event (2.92 to 4.86)
+  rate over all trips of these 2,756 drivers: 0.302 per 100 km
+
+======================================================================================================================
+5. Section 4.4, supplement S2.4 and Table 4: the ratio alpha/rho read from the data
+  from: parts 01 and 02 of the solver, run on the data file
+----------------------------------------------------------------------------------------------------------------------
+crash regression with the logarithm of the measured braking rate: coefficient 0.1680 (standard error 0.0342; 3,021 drivers)
+correlation of the logarithms of the rates on a driver's odd and even trips: 0.4702 (2,754 drivers with two or more trips in each set)
+reliability of the rate over all trips (Spearman-Brown): 0.6396; share of the measured rate explained by the other variables: 0.0188
+the correction divides the coefficient by 0.6327: corrected coefficient 0.2656, 95% interval 0.1565 to 0.3714
+
+======================================================================================================================
+6. Section 4.4 and Table 4: the scenarios
+  from: design_full.csv
+----------------------------------------------------------------------------------------------------------------------
+300 wide scenarios
+    crash frequency without care 0.030 to 0.160 a year; kappa 0.100 to 0.250; spread of harsh braking, log(1 + omega2), 0.918 to 1.503
+    harsh braking that full care prevents, 1 - exp(-rho): 20.2 to 80.0%; crashes that full care prevents, 1 - exp(-alpha): 0.2 to 94.7%
+    alpha/rho 0.002 to 10.497; cost of full care 1.2 to 99.8% of the average driver's yearly claims; discount factor 0.900 to 0.980
+100 data-consistent scenarios
+    crash frequency without care 0.031 to 0.159 a year; kappa 0.101 to 0.249; spread of harsh braking, log(1 + omega2), 0.923 to 1.503
+    harsh braking that full care prevents, 1 - exp(-rho): 20.0 to 79.8%; crashes that full care prevents, 1 - exp(-alpha): 5.0 to 42.9%
+    alpha/rho 0.157 to 0.370; cost of full care 1.5 to 99.8% of the average driver's yearly claims; discount factor 0.901 to 0.980
+all scenarios by alpha/rho: alpha/rho above 1 140; alpha/rho 0.4 to 1 81; alpha/rho below 0.4 179
+
+======================================================================================================================
+7. Supplement S1: solving the model
+  from: tables/P5_full_main_runs.csv and _main_scenarios.csv (step 5); the scenario files of steps 4 and 4b
+----------------------------------------------------------------------------------------------------------------------
+scenarios in the tables: 400 (100 data-consistent)
+Up 1 / up 2                              counted in 400 scenarios, left out of 0; premiums and claims differ by at most 0.300% in a rating class; rounds of balancing 2 to 3
+Up 1 / up 3                              counted in 400 scenarios, left out of 0; premiums and claims differ by at most 0.300% in a rating class; rounds of balancing 2 to 3
+No move / up 2                           counted in 400 scenarios, left out of 0; premiums and claims differ by at most 0.290% in a rating class; rounds of balancing 2 to 3
+Up 1 / up 2, band every year             counted in 399 scenarios, left out of 1; premiums and claims differ by at most 0.300% in a rating class; rounds of balancing 3 to 6
+Discount of equal strength               counted in 400 scenarios, left out of 0; premiums and claims differ by at most 0.290% in a rating class; rounds of balancing 1 to 3
+Control: band at random                  counted in 400 scenarios, left out of 0
+Control: care cannot change the band     counted in 400 scenarios, left out of 0; premiums and claims differ by at most 0.300% in a rating class; rounds of balancing 2 to 3
+Control: up 2 for everyone               counted in 400 scenarios, left out of 0
+Up 1 / up 2 if all the spread were luck  counted in 400 scenarios, left out of 0; premiums and claims differ by at most 0.300% in a rating class; rounds of balancing 2 to 3
+left out (base rates not balanced): Up 1 / up 2, band every year in scenario 168
+band every year: 1 scenario(s) not balanced after eight rounds were solved again with up to twelve; 0 balanced then
+the discount d, data-consistent scenarios (100): median 0.271, from 0.071 to 0.415; at the upper limit of 0.9 in 0
+the discount d, all scenarios (400): median 0.191, from 0.010 to 0.415; at the upper limit of 0.9 in 0
+data-consistent scenarios: cut-off (events a year) median 18, from 9 to 24; years with a crash in the good band at the start 0.501 to 0.525; step per year with a crash under up 1 / up 2, median 1.436
+all scenarios: cut-off (events a year) median 18, from 7 to 24; years with a crash in the good band at the start 0.500 to 0.544; step per year with a crash under up 1 / up 2, median 1.438
+
+======================================================================================================================
+8. Table 5, Figure 3 and Sections 5.1 to 5.6: results
+  from: tables/P5_full_main_runs.csv and _main_driver_groups_runs.csv (step 5)
+----------------------------------------------------------------------------------------------------------------------
+data-consistent scenarios (100): medians; the change in crashes also at its 5th and 95th percentile
+                                              n  crashes      5th     95th  fewer per 1,000  braking     cost  pricing   step
+  Up 1 / up 2                               100   -2.156   -6.057   -0.251    100     1.880   -4.912   -0.778   0.9421  1.436
+  Up 1 / up 3                               100   -2.893   -8.279   -0.347    100     2.565   -7.091   -0.517   1.0036  1.821
+  No move / up 2                            100   -2.341   -5.081   -0.536    100     1.962   -7.125   -0.448   1.3595  0.825
+  Up 1 / up 2, band every year              100   -1.587   -6.060   -0.035     95     1.413   -4.463   +1.091   1.7379  1.421
+  Discount of equal strength                100   -1.744   -5.188   -0.215    100     1.457   -4.002   -0.565   0.9803       
+  Control: band at random                   100   -0.510   -3.018   +0.075     87     0.413            -0.335   0.9183  1.492
+  Control: care cannot change the band      100   -0.422   -2.637   +0.200     77     0.307            -0.212   0.9376  1.489
+  Control: up 2 for everyone                100   -0.645   -4.628   +0.325     74     0.455            -0.339   0.8578  2.000
+  Up 1 / up 2 if all the spread were luck   100   -2.690   -7.575   -0.272    100     2.220   -5.590   -1.107   0.8914  1.452
+  (fewer: scenarios with fewer crashes than under the traditional rule; per 1,000: crashes avoided a year for every 1,000 drivers;
+   cost: claims plus the cost of care; pricing: the pricing error, traditional rule = 1; step: levels per year with a crash)
+all scenarios (400): medians; the change in crashes also at its 5th and 95th percentile
+                                              n  crashes      5th     95th  fewer per 1,000  braking     cost  pricing   step
+  Up 1 / up 2                               400   -4.544  -10.901   -0.324    400     3.268   -4.630   -2.738   0.8844  1.438
+  Up 1 / up 3                               400   -6.392  -17.176   -0.468    400     4.546   -7.408   -3.502   0.9082  1.817
+  No move / up 2                            400   -2.235   -5.647   +1.153    358     1.661   -5.473   -0.514   1.3057  0.811
+  Up 1 / up 2, band every year              399   -1.909  -10.819   +4.828    319     1.554   -3.328   +1.019   1.6651  1.436
+  Discount of equal strength                400   -1.703   -4.918   -0.219    400     1.270   -1.893   -0.999   0.9740       
+  Control: band at random                   400   -2.656  -10.328   +0.042    368     1.788            -1.862   0.8671  1.492
+  Control: care cannot change the band      400   -2.381   -9.639   +0.130    348     1.659            -1.644   0.8933  1.482
+  Control: up 2 for everyone                400   -3.858  -17.071   +0.250    341     2.771            -2.824   0.7921  2.000
+  Up 1 / up 2 if all the spread were luck   400   -5.423  -12.588   -0.377    400     3.825   -4.029   -3.577   0.8263  1.464
+  (fewer: scenarios with fewer crashes than under the traditional rule; per 1,000: crashes avoided a year for every 1,000 drivers;
+   cost: claims plus the cost of care; pricing: the pricing error, traditional rule = 1; step: levels per year with a crash)
+
+pairs of rules, scenario by scenario (about equal = within 0.1 percentage points)
+                                                 data-consistent scenarios       all scenarios             
+  first rule / second rule                          n  first  equal  second         n  first  equal  second
+  up 1 / up 2  /  discount                        100     52     15      33       400    295     31      74
+  up 1 / up 2  /  band at random                  100    100      0       0       400    375     12      13
+  up 1 / up 2  /  care cannot change              100    100      0       0       400    398      2       0
+  up 1 / up 2  /  up 2 for everyone               100     99      1       0       400    213      8     179
+  up 1 / up 3  /  up 2 for everyone               100    100      0       0       400    346     13      41
+  up 1 / up 3  /  up 1 / up 2                     100     95      5       0       400    383     15       2
+  up 1 / up 2  /  no move / up 2                  100     26     16      58       400    249     42     109
+  band every year  /  up 1 / up 2                 100     31     15      54       399    105     43     251
+  (first, second: scenarios in which that rule has fewer crashes)
+
+by group of drivers (their chance of the good band under the rule: above 95%, in between, below 5%)
+  data-consistent scenarios: medians; the premium also at its lowest and highest, and the scenarios in which the group pays less
+                                 group of drivers                    n   share  crashes  braking  premium   lowest  highest pays less
+  Up 1 / up 2                    nearly always in the good band    100  0.3229   -0.218   -1.325  -12.754   -15.93    -6.51       100
+  Up 1 / up 2                    in between                        100  0.5409   -3.471   -7.391   -0.497    -8.99    +5.71        55
+  Up 1 / up 2                    nearly always in the poor band    100  0.1396   -1.369   -3.249  +13.803    -4.42   +22.24         2
+  Up 1 / up 3                    nearly always in the good band    100  0.3315   -0.450   -2.548  -20.291   -24.84   -13.03       100
+  Up 1 / up 3                    in between                        100  0.5292   -4.578  -11.412   -0.059   -12.06    +9.84        51
+  Up 1 / up 3                    nearly always in the poor band    100  0.1316   -1.560   -4.452  +25.937    -1.15   +38.44         1
+  No move / up 2                 nearly always in the good band    100  0.3248   +1.032   +0.162  -19.579   -35.09    -9.25       100
+  No move / up 2                 in between                        100  0.5433   -4.738  -10.188   -0.041    -7.89   +10.31        51
+  No move / up 2                 nearly always in the poor band    100  0.1318   -2.084   -4.955  +29.235    -0.97   +53.34         1
+  Up 1 / up 2, band every year   nearly always in the good band    100  0.3163   +0.378   -0.040  -48.443   -65.71   -22.71       100
+  Up 1 / up 2, band every year   in between                        100  0.5792   -3.691  -11.003  -14.708   -41.82    +6.51        93
+  Up 1 / up 2, band every year   nearly always in the poor band    100  0.1013   +2.301   +1.031 +205.186  +128.56  +311.29         0
+  Discount of equal strength     nearly always in the good band    100  0.3261   -0.187   -1.256  -13.388   -21.72    -5.19       100
+  Discount of equal strength     in between                        100  0.5464   -2.834   -7.050   +0.444    -7.50    +5.31        43
+  Discount of equal strength     nearly always in the poor band    100  0.1274   -0.429   -0.821  +17.261    -1.49   +32.03         1
+  all scenarios: medians; the premium also at its lowest and highest, and the scenarios in which the group pays less
+                                 group of drivers                    n   share  crashes  braking  premium   lowest  highest pays less
+  Up 1 / up 2                    nearly always in the good band    400  0.3151   -0.106   -0.470  -12.277   -19.21    -4.20       400
+  Up 1 / up 2                    in between                        400  0.5385   -6.575   -5.550   -3.860   -16.51    +5.71       304
+  Up 1 / up 2                    nearly always in the poor band    400  0.1483   -5.216   -4.116   +7.203   -14.70   +28.76       129
+  Up 1 / up 3                    nearly always in the good band    400  0.3227   -0.267   -1.006  -19.744   -28.37    -7.05       400
+  Up 1 / up 3                    in between                        400  0.5339   -9.800   -9.326   -5.075   -25.14    +9.84       292
+  Up 1 / up 3                    nearly always in the poor band    400  0.1404   -7.279   -6.152  +16.364   -23.96   +51.84       119
+  No move / up 2                 nearly always in the good band    400  0.3059   +5.602   +2.308  -14.910   -35.09   +11.26       395
+  No move / up 2                 in between                        400  0.5484   -7.640   -6.615   -0.485    -8.02   +12.07       219
+  No move / up 2                 nearly always in the poor band    400  0.1449   -6.414   -5.012  +16.412    -3.57   +88.78        14
+  Up 1 / up 2, band every year   nearly always in the good band    399  0.3073   +1.588   +0.489  -42.922   -65.91   -15.85       399
+  Up 1 / up 2, band every year   in between                        399  0.5810   -6.164  -10.255  -16.578   -41.82   +11.64       374
+  Up 1 / up 2, band every year   nearly always in the poor band    399  0.1083   +6.722   +1.962 +184.119   +22.85  +362.91         0
+  Discount of equal strength     nearly always in the good band    400  0.3165   -0.069   -0.480   -9.831   -21.72    -1.12       400
+  Discount of equal strength     in between                        400  0.5393   -2.938   -3.810   -0.423   -12.37    +6.18       242
+  Discount of equal strength     nearly always in the poor band    400  0.1444   -0.555   -0.470  +10.607    -5.93   +35.63        15
+
+======================================================================================================================
+9. Section 5.7, supplement S3 and Table S2: robustness
+  from: tables/P5_full_main_cutoff_runs.csv and _main_runs.csv (step 5)
+----------------------------------------------------------------------------------------------------------------------
+the cut-off: up 1 / up 2 in the 100 scenarios solved and balanced at every cut-off; medians, and the 5th and 95th percentile of crashes
+  years with a crash in the good band   crashes      5th     95th  braking     cost  pricing always poor their premium always good their premium
+  30%                                    -2.165   -6.697   -0.201   -3.849   -0.809   0.9074      0.2827        +7.536      0.1301       -17.755
+  50%                                    -2.156   -6.057   -0.251   -4.912   -0.778   0.9421      0.1396       +13.803      0.3229       -12.754
+  70%                                    -1.720   -4.408   -0.241   -5.491   -0.613   0.9684      0.0553       +20.499      0.5571        -7.582
+
+the effect of care on crashes: all scenarios by alpha/rho; median change in crashes
+                              n        up 1 / up 2           discount     band at random care cannot change  up 2 for everyone
+  alpha/rho below 0.4       179             -2.053             -1.722             -0.349             -0.266             -0.393
+  alpha/rho 0.4 to 1         81             -5.080             -2.480             -3.418             -2.962             -5.293
+  alpha/rho above 1         140             -8.169             -1.381             -7.423             -7.079            -12.526
+the stable trait: if all of the spread were luck of the year, up 1 / up 2 would change crashes by -5.423% across 400 scenarios (with the stable trait: -4.544%)
+drivers who are nearly always in one band under up 1 / up 2: median share 0.4615 across 400 scenarios
+
+======================================================================================================================
+10. Supplement S1: the simulation check
+  from: simulation_check_main_100006.json
+----------------------------------------------------------------------------------------------------------------------
+scenario 100006, 200 values of the hidden risk, 400,000 simulated drivers
+  up 1 / up 2                    change in crashes: solution -1.47%, simulation -1.48%; in harsh braking: solution -2.78%, simulation -2.79%
+  up 1 / up 2, band every year   change in crashes: solution -0.36%, simulation -0.35%; in harsh braking: solution -0.90%, simulation -0.97%
+
+check: 62 medians of blocks 8 and 9 were compared with P5_full_main_groups.csv: all agree

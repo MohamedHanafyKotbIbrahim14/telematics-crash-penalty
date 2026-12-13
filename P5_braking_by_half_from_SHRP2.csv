@@ -1,0 +1,9 @@
+division,days_between_the_halves_median,events_on_one_half,drivers_in_group,share_of_drivers,events_per_100km_on_the_other_half,low_95,high_95,times_the_rate_of_drivers_with_no_event,times_low_95,times_high_95,events_per_100km_all_trips,number_of_drivers,bootstrap_replicates
+early and late trips,171,0,1685.5,0.6116,0.2284,0.1965,0.2756,1.0,1.0,1.0,0.302,2756,2000
+early and late trips,171,1,639.0,0.2319,0.2701,0.2472,0.295,1.182,0.959,1.419,0.302,2756,2000
+early and late trips,171,2,250.0,0.0907,0.3924,0.3457,0.446,1.718,1.396,2.125,0.302,2756,2000
+early and late trips,171,3 or more,181.5,0.0659,0.6197,0.5363,0.7075,2.713,2.14,3.366,0.302,2756,2000
+odd and even trips,17,0,1677.5,0.6087,0.2013,0.1862,0.2172,1.0,1.0,1.0,0.302,2756,2000
+odd and even trips,17,1,644.0,0.2337,0.269,0.2469,0.2936,1.337,1.188,1.501,0.302,2756,2000
+odd and even trips,17,2,249.0,0.0903,0.3699,0.3295,0.4186,1.837,1.587,2.138,0.302,2756,2000
+odd and even trips,17,3 or more,185.5,0.0673,0.7539,0.6045,0.9623,3.745,2.918,4.864,0.302,2756,2000

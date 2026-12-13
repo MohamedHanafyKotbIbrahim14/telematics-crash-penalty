@@ -1,0 +1,7 @@
+crash_definition,crashes,per_driver_year_month_exposure,per_driver_year_adjusted_exposure
+all crashes,1765.0,0.5053,0.478
+at-fault crashes (file),1489.0,0.4263,0.4032
+minor + severe,859.5,0.252,0.2381
+severe,185.5,0.0544,0.0514
+at-fault minor + severe (est.),573.5,0.1682,0.1589
+at-fault severe (est.),99.1,0.029,0.0274
