@@ -13,13 +13,13 @@ solved for 400 sets of parameter values, called scenarios. Every result is a cha
 
 ## What is here
 
-| File or folder | What it is |
+| File | What it is |
 |---|---|
 | `P5_crash_penalty_calibrated_v7_4_2.ipynb` | The whole analysis in one notebook: the calibration from the data, the scenarios, the solver of the model, the rules, the tables, the figures and the numbers quoted in the paper. The notebook writes its own helper scripts. It holds no data and no output. |
 | `p5_graphical_abstract.py` | Draws the graphical abstract from the numbers file. |
-| `results/P5_numbers_for_the_paper.txt` | The numbers quoted in the paper, each block with its place in the paper. |
-| `results/tables/` | Results of the model: one row per scenario and rule, and summaries. |
-| `results/calibration/` | Aggregate tables estimated from the data: estimates and averages of groups of drivers only. |
+| `P5_numbers_for_the_paper.txt` | The numbers quoted in the paper, each block with its place in the paper. |
+| `P5_full_main_*.csv` (9 files) | Results of the model: one row per scenario and rule, and summaries. |
+| `P5_*_from_SHRP2.csv` (4 files) | Aggregate tables estimated from the data: estimates and averages of groups of drivers only. |
 | `requirements.txt` | The Python packages that the notebook needs. |
 
 The results are those of the run reported in the paper (notebook version 7.4.2, 13 December 2026).
@@ -54,13 +54,13 @@ NumPy 2.4.5, pandas 3.0.3, SciPy 1.17.1 and Matplotlib 3.10.9.
 
 ## Without the data
 
-The tables in `results/tables/` hold the results of the model behind the tables and figures of the paper. For
-example, in `P5_full_main_runs.csv`, take the 100 rows with `design` equal to `data` and `rule_code` equal to `g1p2`.
+The nine tables named `P5_full_main_*.csv` hold the results of the model behind the tables and figures of the paper.
+For example, in `P5_full_main_runs.csv`, take the 100 rows with `design` equal to `data` and `rule_code` equal to `g1p2`.
 The median of `crash_change_pct` is the change in crashes under up 1 / up 2 in Table 5 of the paper (-2.2%).
 
 The graphical abstract can be drawn from the stored numbers:
 
-    python p5_graphical_abstract.py results/P5_numbers_for_the_paper.txt
+    python p5_graphical_abstract.py P5_numbers_for_the_paper.txt
 
 ## The tables
 
@@ -96,11 +96,11 @@ with `converged` equal to `False` is left out of every summary.
 
 | In the paper | Source |
 |---|---|
-| Table 5, Table S2, Figures 3, 4 and S2 | `results/tables/P5_full_main_runs.csv` |
-| Figure 5 | `results/tables/P5_full_main_driver_groups_runs.csv` |
-| Figure 2 | `results/calibration/P5_braking_by_half_from_SHRP2.csv` |
-| Figure S1 | `results/calibration/P5_braking_stability_from_SHRP2.csv` |
-| Numbers in the text | `results/P5_numbers_for_the_paper.txt` |
+| Table 5, Table S2, Figures 3, 4 and S2 | `P5_full_main_runs.csv` |
+| Figure 5 | `P5_full_main_driver_groups_runs.csv` |
+| Figure 2 | `P5_braking_by_half_from_SHRP2.csv` |
+| Figure S1 | `P5_braking_stability_from_SHRP2.csv` |
+| Numbers in the text | `P5_numbers_for_the_paper.txt` |
 
 Figure 1 of the paper is a flowchart drawn in LaTeX. The notebook draws the other figures in its step 8 and writes
 the numbers file in its step 9. The notebook and the numbers file still name some figures by an earlier numbering:
